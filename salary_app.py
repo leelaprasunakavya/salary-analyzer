@@ -35,9 +35,9 @@ def weighted_salary(df, by):
 
 
 st.title("Salary Analyzer")
-file = st.file_uploader("Upload your salary CSV", type="csv")
+file = st.file_uploader("Upload your salary CSV (optional)", type="csv")
 if not file:
-    st.stop()
+    file = "Data_Science_Jobs_in_India.csv"
 
 raw = pd.read_csv(file)
 raw.columns = raw.columns.str.strip().str.lower()
