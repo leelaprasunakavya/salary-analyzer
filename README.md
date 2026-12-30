@@ -2,6 +2,8 @@
 
 A Streamlit app that explores a Kaggle dataset of data science salaries in India.
 
+Live app: https://salary-analyzer-ufhhgwh5gftakmtyee6agp.streamlit.app
+
 Data source: https://www.kaggle.com/datasets/madhurpant/data-science-jobs-in-india
 
 ## Findings
